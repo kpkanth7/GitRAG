@@ -1,0 +1,17 @@
+.env
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+.streamlit/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+*.faiss
+*.index
+*.log
+.DS_Store

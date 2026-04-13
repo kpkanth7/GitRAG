@@ -1,0 +1,8 @@
+streamlit>=1.39
+python-dotenv>=1.0
+gitingest>=0.1.4
+huggingface_hub>=0.35
+sentence-transformers>=3.2
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+numpy>=1.26
